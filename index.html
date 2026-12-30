@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+/* ============================================================
+   غيّر من هنا بس.
+   ============================================================ */
+const CONFIG = {
+  freeWhen:  "",             // ميعاد الحصة المجانية، زي "الجمعة 15 يناير، الساعة 8 بالليل". فاضي = مش هيظهر
+  whatsapp:  "01116259172",  // رقم الواتساب اللي بيرد على الأسئلة
+  scriptUrl: "https://script.google.com/macros/s/AKfycbwxESM2HhGvewkl9DX-rNAs223j_a-gIiOZttnfejJO3dd1Y_kwekgTO3-lPQIbS0fSvA/exec"  // لينك الشيت. لينك الجروب نفسه مش هنا، ده في الشيت في صفحة "الإعدادات"
+};
+/* ===================== آخر حاجة تتغير ===================== */
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أول حصة مراجعة برمجة ببلاش | م. عبدالرحمن علاء</title>
+<meta name="description" content="سجل في أول حصة مراجعة برمجة ببلاش، أونلاين لتانية ثانوي بكالوريا لغات مع م. عبدالرحمن علاء.">
+<meta name="theme-color" content="#1f3df0">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="أول حصة مراجعة برمجة ببلاش | م. عبدالرحمن علاء">
+<meta property="og:description" content="أونلاين، لتانية ثانوي بكالوريا لغات. سجل واحجز مكانك في الجروب.">
+<meta property="og:url" content="https://abdo2382.github.io/free-revision/">
+<meta property="og:image" content="https://abdo2382.github.io/free-revision/assets/share-free.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preload" href="assets/cairo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<main id="page">
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="teacher">م. عبدالرحمن علاء</p>
+      <h1><span>أول حصة مراجعة</span> <span>برمجة ببلاش</span></h1>
+      <p class="lead">أونلاين، لتانية ثانوي بكالوريا لغات. سجل وادخل جروب الواتساب، وميعاد الحصة ولينكها هينزلوا فيه.</p>
+      <p class="when" id="when" hidden></p>
+      <a class="key" href="#register">سجل ببلاش</a>
+      <a class="resume" href="#done" id="resume" hidden></a>
+    </div>
+    <div class="hero-art">
+      <img class="computer" src="assets/robot.webp" width="1000" height="940" alt="كمبيوتر أصفر صغير بيضحك وعينيه حرف ع" fetchpriority="high">
+      <img class="disk d2" src="assets/disk-2.webp" width="238" height="262" alt="">
+      <img class="disk d3" src="assets/disk-3.webp" width="206" height="235" alt="">
+      <img class="disk d4" src="assets/disk-4.webp" width="262" height="265" alt="">
+      <img class="disk d5" src="assets/disk-5.webp" width="237" height="259" alt="">
+      <img class="disk d6" src="assets/disk-6.webp" width="212" height="236" alt="">
+      <img class="disk d7" src="assets/disk-7.webp" width="261" height="253" alt="">
+    </div>
+  </section>
+
+  <section class="register" id="register">
+    <div class="side">
+      <h2 data-rise>سجل ببلاش</h2>
+      <img class="one-key" data-rise style="--d:1" src="assets/monitor.webp" width="1000" height="923" alt="" loading="lazy">
+    </div>
+    <form id="form" novalidate>
+      <div class="sheet" data-rise>
+        <div class="field">
+          <label for="name">الاسم</label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="name-error">
+          <p class="error" id="name-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="phone">رقم الواتساب</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" dir="ltr" maxlength="20" required aria-describedby="phone-error">
+          <p class="error" id="phone-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="school">المدرسة</label>
+          <input id="school" name="school" type="text" autocomplete="off" maxlength="120" required aria-describedby="school-error">
+          <p class="error" id="school-error" hidden></p>
+        </div>
+        <p class="trap" aria-hidden="true"><label>سيب الخانة دي فاضية <input name="website" type="text" tabindex="-1" autocomplete="off"></label></p>
+        <p class="failed" id="failed" role="alert" hidden></p>
+      </div>
+
+      <div class="keyboard" id="keyboard" data-rise>
+        <picture>
+          <source media="(max-width: 899px)" srcset="assets/keyboard-small.webp" width="1120" height="630">
+          <img class="keys" src="assets/keyboard.webp" width="2320" height="930" alt="" loading="lazy">
+        </picture>
+        <img class="pressed" src="assets/keyboard-pressed.webp" width="1000" height="330" alt="" loading="lazy">
+        <button class="space" type="submit" id="submit">سجل ببلاش</button>
+      </div>
+    </form>
+  </section>
+
+  <footer>
+    <p class="sign" data-rise>م. عبدالرحمن علاء</p>
+    <p><a id="ask" href="#" target="_blank" rel="noopener">عندك سؤال؟ ابعت على واتساب</a></p>
+  </footer>
+</main>
+
+<main id="done" hidden>
+  <section class="done-top">
+    <img src="assets/registered.webp" width="1100" height="1016" alt="" id="done-art">
+    <div>
+      <h1 id="done-title" tabindex="-1">تم التسجيل</h1>
+      <p class="joined" id="joined"></p>
+    </div>
+  </section>
+
+  <section class="join">
+    <a class="key whatsapp" id="group" href="#" target="_blank" rel="noopener"></a>
+    <p class="again"><button type="button" id="again">تسجيل طالب تاني</button></p>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
