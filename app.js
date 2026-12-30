@@ -119,7 +119,7 @@
 
     $('done-title').textContent = `${s.inSheet ? 'تم التسجيل' : 'فاضل خطوة'} يا ${firstName(s.name)}`;
     $('done-art').src = s.inSheet ? 'assets/registered.webp' : 'assets/monitor.webp'; // "تم التسجيل" أو "فاضل زرار واحد"
-    const when = CONFIG.freeWhen ? `الحصة ${CONFIG.freeWhen}. ` : '';
+    const when = CONFIG.freeWhen ? `الحصة ${CONFIG.freeWhen.replace(/ (\d+) /g, '\u00a0$1\u00a0')}. ` : ''; // عشان "الساعة 8 بالليل" ما تتقسمش على سطرين
     $('joined').textContent = s.group ? `${when}فاضل تدخل الجروب، لينك الحصة هينزل فيه.` : `${when}ابعتلنا على واتساب وهنبعتلك لينك الجروب.`;
     $('group').textContent = s.group ? 'ادخل جروب الواتساب' : 'اطلب لينك الجروب';
     $('group').href = s.group || whatsapp(`السلام عليكم، أنا ${s.name}.\nسجلت في أول حصة مراجعة برمجة المجانية، ومحتاج لينك الجروب.${s.inSheet ? '' : `\nالرقم: ${s.phone}\nالمدرسة: ${s.school}`}`);

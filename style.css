@@ -42,8 +42,11 @@ h2 { font-size: var(--title); }
 .hero h1 { font-size: calc(var(--display) * .9); line-height: 1.1; margin-top: 20px; }
 .hero h1 span { display: block; white-space: nowrap; }
 .hero h1 span + span { color: var(--yellow); }
+.when {
+  width: fit-content; margin-top: 18px; padding: .1em .55em .22em; border-radius: 12px; background: var(--cream); color: var(--ink);
+  font-size: min(5.2vw, 2.4rem); font-weight: 1000; line-height: 1.6; white-space: nowrap;
+}
 .lead { margin-top: 18px; font-size: var(--m); font-weight: 700; max-width: 31ch; text-wrap: balance; }
-.when { margin-top: 14px; font-size: var(--m); font-weight: 900; color: var(--yellow); }
 .hero .key { margin-top: 22px; }
 .resume { display: block; margin-top: 20px; width: fit-content; font-weight: 800; text-underline-offset: 6px; }
 .hero-art { position: relative; aspect-ratio: 1080 / 1010; margin: 8px calc(var(--margin) * -1) 0; }
@@ -131,7 +134,8 @@ footer a { font-weight: 800; font-size: var(--m); text-underline-offset: 7px; }
   :root { --display: min(6.5vw, 7.6rem); --body: 1.1875rem; --m: 1.5rem; --l: 2.2rem; }
   .hero { display: grid; grid-template-columns: 54fr 46fr; align-items: center; min-height: min(100svh, 58vw); padding-block: 40px; }
   .teacher { font-size: var(--l); }
-  .lead { line-height: 1.6; margin-top: 24px; max-width: 40ch; }
+  .when { margin-top: 26px; font-size: min(2.4vw, 2.8rem); }
+  .lead { line-height: 1.6; margin-top: 18px; max-width: 40ch; }
   .hero .key { margin-top: 32px; padding-inline: 44px; min-height: 76px; }
   .hero-art { margin: 0 0 0 calc(var(--margin) * -.4); }
 
